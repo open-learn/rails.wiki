@@ -1,3 +1,7 @@
+# [Rails Tutorial Checklist](https://github.com/team-vietnam/rails/wiki/Rails-Tutorial-Checklist)
+
+Content of [Ruby on Rails Tutorial by Michael Hartl](https://www.railstutorial.org/book)
+
 ## Chapter 1 From zero to deploy
 - [ ] 1.1 Introduction
 - [ ] 1.1.1 Prerequisites
